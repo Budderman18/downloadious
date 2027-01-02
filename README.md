@@ -7,6 +7,7 @@ Forked version of Invidious that drastically improves its downloading functional
 - "Archive downloads" - Downloaded videos now automatically store in the invidious directory, and can be viewed anytime without any YouTube access (i.e. even if "Sign in to confirm you are not a bot" occurs)
 - Admin accounts to utilize the above feature. Normal users can only download like regular invidious works. Admins wil have the ability to archive download.
 - "Download all/ Archive all" button on playlists & channels, with option to specify resolution and weather or not to replace existing videos (so if the button needs to be re-clicked due to bot detection, you can skip what was already archived)
+- Sponserblock support in downloads: SKip function will fully remove that segment from the download/archive
 - Add "Show title, Show description, Show Comments" options, mostly for next point to work
 - Only ping Youtube if either an non-archived resolution is selected OR if any of the buttons above are pressed, to help reduce not only dependacy on YOuTube's servers, but to help reduce bot detection.
 
